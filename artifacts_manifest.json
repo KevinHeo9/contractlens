@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "archive": "contractlens_frozen_models.zip",
+  "archive_sha256": "d81cec0b981827c32167ea4f435372b8b5dd50dd8659254c51500cc1f0ebe597",
+  "model_files": {
+    "models/baseline/balanced_logistic_regression.joblib": "be7390220c8c77db5eae0ab7731ec0d719ffa1c6b773eefd9726bc90decef1dd",
+    "models/transformers/legalbert/best/config.json": "b00f8bfa9e8704b1ee27560550980b7d0a527aab1310395f19f7d73c9bd282d1",
+    "models/transformers/legalbert/best/model.safetensors": "b65e0c47e0386923cbf88902238e116772ce4ebedb33430600dab113571f60a7",
+    "models/transformers/legalbert/best/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "models/transformers/legalbert/best/tokenizer.json": "748b33bb35e7b2b1deb1fba79cf9dbf616fe0f8329ab7c7a880e123d8a0f1f13",
+    "models/transformers/legalbert/best/tokenizer_config.json": "7b082b48a08a0b5c5939d99472e33addce3d96202155e33f7928cecd171186a0",
+    "models/transformers/legalbert/best/vocab.txt": "3aaa02f2e3a397eee0f813caa567c87cddab1045a4a6b8ac6261f0cc799efb8f"
+  },
+  "research_files": {
+    "data/processed/dataset_config.json": "61ca8c36c7e9403ef769b7599a0c2358a50b7681dfad4a2f1f66821292de5439",
+    "results/final_evaluation/BERT_test_class_report.csv": "c4a5341546e105bc6f07c247ec6da78c817529b018cc775d58f16b74a1a6d33a",
+    "results/final_evaluation/Balanced_LR_test_class_report.csv": "cdc01ab9a023f52ae670b0527bd87ac22e0fb52d8804f30b66ea9b62be5cbdd0",
+    "results/final_evaluation/BiLSTM_test_class_report.csv": "316c0a4c11132a45d6a5b46a62ea9662c637fefe71eb795ed2a67350ca8a649d",
+    "results/final_evaluation/LegalBERT_test_class_report.csv": "ee0ddf3dbe25b1855715cf903ce963536b210eca219e74178a19dcf407448ceb",
+    "results/final_evaluation/Logistic_Regression_test_class_report.csv": "9bef18b4e7ded2afbacd41bac1f705a725c88c825418fe9a8b9ac1b5c2080a4b",
+    "results/final_evaluation/Majority_Class_test_class_report.csv": "fd0c6c099ff3d295ddc8ca2034a905126a3c25e2f6862fd3bff5bc6e1bceef41",
+    "results/final_evaluation/confidence_policy.json": "59915ed01b108c6f44abd852c0780c7291d6d3df07f8575dfe90a4b67f855639",
+    "results/final_evaluation/confidence_test_policy.csv": "3e45bc94763b93ab0d8860bc022abd08e9481397a2e724bfa3bb271ab8298a28",
+    "results/final_evaluation/paired_full_data.json": "4a402a0462f1705c1365ae0a33a7d5fe682390a81fa0ee7e185ea7a24ebd9ab2",
+    "results/final_evaluation/protocol.json": "5311c9876f9b3366382294901bb5a2ca9c88fa27ee3f7205e4b795438c2feb68",
+    "results/final_evaluation/reliability_bins.csv": "80a95fcd87ab186101866b0d08d2e40ff95d599a1ec4dee55365cf19a3933745",
+    "results/final_evaluation/test_audit.json": "6ea565589daaabfb5bc7c746fc0dfbe59b40f74576125ea5215800eed33b6966",
+    "results/final_evaluation/test_reliability.png": "afabc926ee5245a399641a93a663104311393760b85f7c9d679e8dc5b56f9341",
+    "results/final_evaluation/test_results.csv": "a07c762d136070813abfefb78a4ef44cf8f117294cff6b220e9b82a900152e0f",
+    "results/final_evaluation/v2_augmentation_validation_summary.csv": "07577156c48239a5f2b24ddcc31a289ff8f40327bc75450631a5206f5ba36aba",
+    "results/final_evaluation/v2_synthetic_length_summary.json": "31afdbb037e77c87cfefc1c160cbb589767612d2bdaeb44542ebf3af18f3d8f9",
+    "tests/frozen_reference.json": "43e2c9eed3fdfdbd331ddedab5e9b43c80004b47c2be08384c135ee7c7594594"
+  }
+}

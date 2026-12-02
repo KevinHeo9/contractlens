@@ -1,0 +1,11 @@
+{
+  "macro_f1_difference": 0.0184507967130505,
+  "bootstrap_95_percentile_interval": [
+    0.005958395455627893,
+    0.03144476507794308
+  ],
+  "both_correct": 2546,
+  "legalbert_only": 60,
+  "balanced_lr_only": 17,
+  "both_wrong": 43
+}

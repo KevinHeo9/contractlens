@@ -1,0 +1,17 @@
+,precision,recall,f1-score,support
+Amendments,0.0,0.0,0.0,219.0
+Arbitration,0.0,0.0,0.0,47.0
+Assignments,0.0,0.0,0.0,191.0
+Compliance With Laws,0.0,0.0,0.0,205.0
+Confidentiality,0.0,0.0,0.0,161.0
+Fees,0.0,0.0,0.0,86.0
+Governing Laws,0.20855213803450862,1.0,0.34512725015518314,556.0
+Indemnifications,0.0,0.0,0.0,147.0
+Indemnity,0.0,0.0,0.0,26.0
+Insurances,0.0,0.0,0.0,126.0
+Intellectual Property,0.0,0.0,0.0,61.0
+Notices,0.0,0.0,0.0,408.0
+Payments,0.0,0.0,0.0,117.0
+Remedies,0.0,0.0,0.0,109.0
+Terminations,0.0,0.0,0.0,113.0
+Warranties,0.0,0.0,0.0,94.0

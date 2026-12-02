@@ -1,0 +1,5 @@
+Python: 3.11.18
+torch: 2.15.0+cpu transformers: 4.57.6 sklearn: 1.6.1 streamlit: 1.68.0
+LegalBERT: 16/16 labels matched; max probability delta 0.00000000
+Balanced LR: 16/16 labels matched; max probability delta 0.00000000
+PASS: frozen artifact, paired inference, dual-model UI and metric-switch smoke tests.

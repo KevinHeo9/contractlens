@@ -9,6 +9,12 @@ ContractLens investigates classification of 16 business-relevant clause categori
 
 Run notebooks 00–07 in order in Google Colab using a clean `MyDrive/ContractLens` workspace. Notebooks 03–06 use a GPU where available; 00–02 and 07 use CPU. Notebook 08 creates and verifies the locked CPU demonstration environment. Each notebook records its own settings and outputs. The lockfile below is for **inference and the demonstration**, not a guarantee of bitwise reproducibility of GPU training. Official test results are frozen; the same benchmark was previously explored, so this is not independent external validation.
 
+Install [uv](https://docs.astral.sh/uv/). The locked environment targets Python 3.13 on x86-64 Linux and Windows.
+
+Download `contractlens_demo.zip` from the [Academic Final Project release](https://github.com/KevinHeo9/contractlens/releases/tag/v1.0.0-academic). The archive contains the frozen model artifacts and is distributed separately from the Git repository because of its size. Do not modify or repackage the archive, as its SHA-256 hash is verified during model restoration.
+
+The demonstration has been successfully verified in an isolated Linux CPU environment and a clean Windows GitHub checkout. Both live clause classification and the research results interface were tested. No GPU, API key, or additional model training is required.
+
 ## Run the demonstration from a checkout
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/). This lock targets Python 3.13 on x86-64 Linux and Windows. Obtain the exact `contractlens_demo.zip` produced by Notebook 07 from the project author (in `MyDrive/ContractLens/deliverables`). It is kept out of Git because it contains large model weights. Access to the archive is required; the repository alone does not contain those weights. Do not substitute an arbitrary joblib file. Before sharing the archive, review upstream license and attribution requirements.

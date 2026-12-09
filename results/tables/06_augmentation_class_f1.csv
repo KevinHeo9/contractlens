@@ -1,0 +1,145 @@
+seed,arm,category,f1
+42,real_only,Amendments,0.9659863945578231
+42,real_only,Arbitration,0.9494949494949495
+42,real_only,Assignments,0.9565217391304348
+42,real_only,Compliance With Laws,0.9451073985680191
+42,real_only,Confidentiality,0.975
+42,real_only,Fees,0.9012345679012346
+42,real_only,Governing Laws,0.9945848375451264
+42,real_only,Indemnifications,0.7633587786259542
+42,real_only,Indemnity,0.3783783783783784
+42,real_only,Insurances,0.9433962264150944
+42,real_only,Intellectual Property,0.9133858267716536
+42,real_only,Notices,0.9554140127388535
+42,real_only,Payments,0.891566265060241
+42,real_only,Remedies,0.9279279279279279
+42,real_only,Terminations,0.8974358974358975
+42,real_only,Warranties,0.9080459770114943
+42,real_replay,Amendments,0.9703872437357631
+42,real_replay,Arbitration,0.9375
+42,real_replay,Assignments,0.9717223650385605
+42,real_replay,Compliance With Laws,0.9598108747044918
+42,real_replay,Confidentiality,0.9751552795031055
+42,real_replay,Fees,0.9202453987730062
+42,real_replay,Governing Laws,0.990990990990991
+42,real_replay,Indemnifications,0.8150943396226416
+42,real_replay,Indemnity,0.4578313253012048
+42,real_replay,Insurances,0.9803921568627451
+42,real_replay,Intellectual Property,0.921875
+42,real_replay,Notices,0.959493670886076
+42,real_replay,Payments,0.900398406374502
+42,real_replay,Remedies,0.9406392694063926
+42,real_replay,Terminations,0.9026548672566371
+42,real_replay,Warranties,0.9017341040462428
+42,synthetic,Amendments,0.958904109589041
+42,synthetic,Arbitration,0.9494949494949495
+42,synthetic,Assignments,0.9742268041237113
+42,synthetic,Compliance With Laws,0.9688249400479616
+42,synthetic,Confidentiality,0.9813664596273292
+42,synthetic,Fees,0.9044585987261147
+42,synthetic,Governing Laws,0.9954914337240758
+42,synthetic,Indemnifications,0.6126126126126126
+42,synthetic,Indemnity,0.35772357723577236
+42,synthetic,Insurances,0.9765625
+42,synthetic,Intellectual Property,0.9375
+42,synthetic,Notices,0.959493670886076
+42,synthetic,Payments,0.9011857707509882
+42,synthetic,Remedies,0.9488372093023256
+42,synthetic,Terminations,0.905982905982906
+42,synthetic,Warranties,0.9502762430939227
+123,real_only,Amendments,0.9617977528089887
+123,real_only,Arbitration,0.9591836734693877
+123,real_only,Assignments,0.9656992084432717
+123,real_only,Compliance With Laws,0.957345971563981
+123,real_only,Confidentiality,0.975609756097561
+123,real_only,Fees,0.8901098901098901
+123,real_only,Governing Laws,0.9954914337240758
+123,real_only,Indemnifications,0.5358851674641149
+123,real_only,Indemnity,0.35036496350364965
+123,real_only,Insurances,0.9606299212598425
+123,real_only,Intellectual Property,0.8939393939393939
+123,real_only,Notices,0.9661229611041405
+123,real_only,Payments,0.8646288209606987
+123,real_only,Remedies,0.9363636363636364
+123,real_only,Terminations,0.8837209302325582
+123,real_only,Warranties,0.9204545454545454
+123,real_replay,Amendments,0.952808988764045
+123,real_replay,Arbitration,0.9591836734693877
+123,real_replay,Assignments,0.968421052631579
+123,real_replay,Compliance With Laws,0.9523809523809523
+123,real_replay,Confidentiality,0.9784615384615385
+123,real_replay,Fees,0.926829268292683
+123,real_replay,Governing Laws,0.9927667269439421
+123,real_replay,Indemnifications,0.8251748251748252
+123,real_replay,Indemnity,0.3333333333333333
+123,real_replay,Insurances,0.9721115537848606
+123,real_replay,Intellectual Property,0.90625
+123,real_replay,Notices,0.9661229611041405
+123,real_replay,Payments,0.8803088803088803
+123,real_replay,Remedies,0.944954128440367
+123,real_replay,Terminations,0.8867924528301887
+123,real_replay,Warranties,0.9289617486338798
+123,synthetic,Amendments,0.9401330376940134
+123,synthetic,Arbitration,0.9292929292929293
+123,synthetic,Assignments,0.9680851063829787
+123,synthetic,Compliance With Laws,0.964200477326969
+123,synthetic,Confidentiality,0.9813664596273292
+123,synthetic,Fees,0.9
+123,synthetic,Governing Laws,0.9927797833935018
+123,synthetic,Indemnifications,0.75
+123,synthetic,Indemnity,0.47058823529411764
+123,synthetic,Insurances,0.9615384615384616
+123,synthetic,Intellectual Property,0.9090909090909091
+123,synthetic,Notices,0.9712858926342073
+123,synthetic,Payments,0.8941176470588236
+123,synthetic,Remedies,0.9363636363636364
+123,synthetic,Terminations,0.8857142857142857
+123,synthetic,Warranties,0.9354838709677419
+2026,real_only,Amendments,0.9624724061810155
+2026,real_only,Arbitration,0.9690721649484536
+2026,real_only,Assignments,0.9604221635883905
+2026,real_only,Compliance With Laws,0.9704433497536946
+2026,real_only,Confidentiality,0.9813664596273292
+2026,real_only,Fees,0.8734177215189873
+2026,real_only,Governing Laws,0.9945848375451264
+2026,real_only,Indemnifications,0.6098654708520179
+2026,real_only,Indemnity,0.3464566929133858
+2026,real_only,Insurances,0.9761904761904762
+2026,real_only,Intellectual Property,0.9090909090909091
+2026,real_only,Notices,0.9711417816813049
+2026,real_only,Payments,0.8979591836734694
+2026,real_only,Remedies,0.9327354260089686
+2026,real_only,Terminations,0.8898678414096917
+2026,real_only,Warranties,0.9508196721311475
+2026,real_replay,Amendments,0.9706546275395034
+2026,real_replay,Arbitration,0.9591836734693877
+2026,real_replay,Assignments,0.9639175257731959
+2026,real_replay,Compliance With Laws,0.9429280397022333
+2026,real_replay,Confidentiality,0.9665653495440729
+2026,real_replay,Fees,0.8695652173913043
+2026,real_replay,Governing Laws,0.9963963963963964
+2026,real_replay,Indemnifications,0.8698412698412699
+2026,real_replay,Indemnity,0.25
+2026,real_replay,Insurances,0.953125
+2026,real_replay,Intellectual Property,0.9152542372881356
+2026,real_replay,Notices,0.9639751552795031
+2026,real_replay,Payments,0.8467741935483871
+2026,real_replay,Remedies,0.9357798165137615
+2026,real_replay,Terminations,0.9009009009009009
+2026,real_replay,Warranties,0.9139784946236559
+2026,synthetic,Amendments,0.9490022172949002
+2026,synthetic,Arbitration,0.9494949494949495
+2026,synthetic,Assignments,0.9658792650918635
+2026,synthetic,Compliance With Laws,0.9653465346534653
+2026,synthetic,Confidentiality,0.9634146341463414
+2026,synthetic,Fees,0.8901734104046243
+2026,synthetic,Governing Laws,0.9945848375451264
+2026,synthetic,Indemnifications,0.9003215434083601
+2026,synthetic,Indemnity,0.2777777777777778
+2026,synthetic,Insurances,0.9800796812749004
+2026,synthetic,Intellectual Property,0.9302325581395349
+2026,synthetic,Notices,0.9699248120300752
+2026,synthetic,Payments,0.895397489539749
+2026,synthetic,Remedies,0.9483568075117371
+2026,synthetic,Terminations,0.8918918918918919
+2026,synthetic,Warranties,0.9417989417989417

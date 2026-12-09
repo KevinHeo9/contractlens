@@ -1,0 +1,35 @@
+{
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "torch": "2.14.1+cpu",
+    "transformers": "5.24.0",
+    "safetensors": "0.8.0",
+    "streamlit": "1.68.0",
+    "pyarrow": "23.0.1"
+  },
+  "device": "cpu",
+  "reference_checks": [
+    {
+      "model": "Balanced LR",
+      "matched_labels": 16,
+      "n": 16,
+      "max_abs_probability_difference": 0.0
+    },
+    {
+      "model": "LegalBERT",
+      "matched_labels": 16,
+      "n": 16,
+      "max_abs_probability_difference": 6.556510925292969e-07
+    }
+  ],
+  "ui_smoke_test": "PASS",
+  "example_predictions": [
+    "Confidentiality",
+    "Confidentiality"
+  ],
+  "model_training_performed": false
+}

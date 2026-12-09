@@ -1,0 +1,67 @@
+{
+  "dataset_revision": "c23fdff1a6bf74e0e1a71cb86f1e781d37da888c",
+  "categories": [
+    "Amendments",
+    "Arbitration",
+    "Assignments",
+    "Compliance With Laws",
+    "Confidentiality",
+    "Fees",
+    "Governing Laws",
+    "Indemnifications",
+    "Indemnity",
+    "Insurances",
+    "Intellectual Property",
+    "Notices",
+    "Payments",
+    "Remedies",
+    "Terminations",
+    "Warranties"
+  ],
+  "seed": 42,
+  "primary_metric": "macro_f1",
+  "selected_baseline": "Balanced LR",
+  "selection_rule": "higher validation macro F1; prefer unweighted in an exact tie",
+  "train_rows": 17052,
+  "validation_rows": 2809,
+  "data_sha256": {
+    "train.parquet": "70e258a8f8c1f51afb41208650b0f453a6d0f1bfcba26207bb91a80f9370d93a",
+    "validation.parquet": "c75341a48fa45205974a22736e473b0d8c47435e378690b5da81d6769fc6c173"
+  },
+  "model_files": {
+    "Majority Class": "majority.joblib",
+    "Logistic Regression": "logistic_regression.joblib",
+    "Balanced LR": "balanced_lr.joblib"
+  },
+  "model_sha256": {
+    "Majority Class": "e404bf461bbd6e5369ba8a96e7ff46300c6bc78d5cdfb5afce08fd7a17bce6ae",
+    "Logistic Regression": "6bf2beda3790374a88d3893dab35c800ca3a7aa39291ef9ec950358b9e194699",
+    "Balanced LR": "28df27d6999c2f6fd2b6d9558a616b5683f636cc875323f97501b201afc6e16a"
+  },
+  "feature_options": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 50000,
+    "sublinear_tf": true
+  },
+  "feature_dtype": "float64",
+  "lr_options": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "python_version": "3.13.18",
+  "package_versions": {
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "23.0.1",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0"
+  },
+  "test_evaluated": false
+}

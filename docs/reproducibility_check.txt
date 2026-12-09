@@ -1,0 +1,20 @@
+Fresh temporary Colab CPU environment
+uv 0.13.12 (x86_64-unknown-linux-gnu)
+3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+2.14.1+cpu False
+{'numpy': '2.4.6', 'pandas': '2.2.3', 'scikit-learn': '1.6.1', 'joblib': '1.6.0', 'torch': '2.14.1+cpu', 'transformers': '5.24.0', 'safetensors': '0.8.0', 'streamlit': '1.68.0'}
+
+Frozen model restore: PASS
+
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 3980.82it/s]
+2026-12-06 04:01:20.300 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Balanced LR: 16/16 reference labels; max probability difference 0
+LegalBERT: 16/16 reference labels; max probability difference 8.34465027e-07
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 3710.81it/s]
+Locked CPU inference and Streamlit smoke test: PASS
+
+Windows and clean GitHub clone have not been tested by this notebook.

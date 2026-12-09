@@ -1,0 +1,6 @@
+# Preserve exact bytes for frozen manifests and aggregate artifacts.
+/project_config.json -text
+/models/** -text
+/results/** -text
+/app/** -text
+/data/** -text

@@ -1,0 +1,90 @@
+{
+  "model": "LegalBERT",
+  "pretrained_id": "nlpaueb/legal-bert-base-uncased",
+  "pretrained_revision": "15b570cbf88259610b082a167dacc190124f60f6",
+  "dataset_revision": "c23fdff1a6bf74e0e1a71cb86f1e781d37da888c",
+  "categories": [
+    "Amendments",
+    "Arbitration",
+    "Assignments",
+    "Compliance With Laws",
+    "Confidentiality",
+    "Fees",
+    "Governing Laws",
+    "Indemnifications",
+    "Indemnity",
+    "Insurances",
+    "Intellectual Property",
+    "Notices",
+    "Payments",
+    "Remedies",
+    "Terminations",
+    "Warranties"
+  ],
+  "data_sha256": {
+    "train.parquet": "70e258a8f8c1f51afb41208650b0f453a6d0f1bfcba26207bb91a80f9370d93a",
+    "validation.parquet": "c75341a48fa45205974a22736e473b0d8c47435e378690b5da81d6769fc6c173"
+  },
+  "settings": {
+    "max_length": 384,
+    "batch_size": 8,
+    "accumulation_steps": 2,
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "training_precision": "fp16 AMP",
+    "validation_precision": "fp32"
+  },
+  "seed": 42,
+  "class_weights": [
+    0.7299657464027405,
+    2.797244071960449,
+    0.8166666626930237,
+    1.118310570716858,
+    1.0765151977539062,
+    1.876320481300354,
+    0.3411491811275482,
+    1.1559110879898071,
+    3.9915730953216553,
+    0.9804508090019226,
+    2.3068182468414307,
+    0.4364250600337982,
+    1.2627369165420532,
+    1.629587173461914,
+    0.9679836630821228,
+    2.166158437728882
+  ],
+  "parameter_count": 109494544,
+  "best_epoch": 1,
+  "epochs_run": 3,
+  "validation_metrics": {
+    "loss": 0.2213182522676134,
+    "accuracy": 0.959060163759345,
+    "macro_f1": 0.9346302463713065,
+    "weighted_f1": 0.9595085478855212
+  },
+  "fit_seconds": 1097.0629521619996,
+  "selection_rule": "highest validation macro F1; first exact tie",
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "python_version": "3.13.16",
+  "package_versions": {
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "23.0.1",
+    "matplotlib": "3.10.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.0",
+    "huggingface-hub": "1.33.0",
+    "safetensors": "0.8.0"
+  },
+  "artifact_sha256": {
+    "config.json": "9f59852e4f056016d234d1ccbe3f8a75eb5b518ff902aa88b93fba5fdc723a45",
+    "model.safetensors": "b4c81d732f9d4807e2a61c735fb6bf66d0625a3fe86ba9cf8fa6cb57763cc02a",
+    "tokenizer.json": "1a92dd6f8948778d5726effe4bb3caf36dd32da7396aad5c139fa5b228a351af",
+    "tokenizer_config.json": "e1c2a61a99bda00f6c55303a210b30e2f92dcf8b555e215812e2eb583e177ffd"
+  },
+  "test_evaluated": false
+}

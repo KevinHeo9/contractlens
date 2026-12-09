@@ -1,0 +1,68 @@
+{
+  "dataset_revision": "c23fdff1a6bf74e0e1a71cb86f1e781d37da888c",
+  "categories": [
+    "Amendments",
+    "Arbitration",
+    "Assignments",
+    "Compliance With Laws",
+    "Confidentiality",
+    "Fees",
+    "Governing Laws",
+    "Indemnifications",
+    "Indemnity",
+    "Insurances",
+    "Intellectual Property",
+    "Notices",
+    "Payments",
+    "Remedies",
+    "Terminations",
+    "Warranties"
+  ],
+  "seed": 42,
+  "train_rows": 17052,
+  "validation_rows": 2809,
+  "data_sha256": {
+    "train.parquet": "70e258a8f8c1f51afb41208650b0f453a6d0f1bfcba26207bb91a80f9370d93a",
+    "validation.parquet": "c75341a48fa45205974a22736e473b0d8c47435e378690b5da81d6769fc6c173"
+  },
+  "primary_metric": "macro_f1",
+  "settings": {
+    "max_length": 384,
+    "batch_size": 8,
+    "accumulation_steps": 2,
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "training_precision": "fp16 AMP",
+    "validation_precision": "fp32"
+  },
+  "models": {
+    "BERT": {
+      "id": "bert-base-uncased",
+      "folder": "bert",
+      "revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+    },
+    "LegalBERT": {
+      "id": "nlpaueb/legal-bert-base-uncased",
+      "folder": "legalbert",
+      "revision": "15b570cbf88259610b082a167dacc190124f60f6"
+    }
+  },
+  "model_manifests": {
+    "BERT": "bert/model_config.json",
+    "LegalBERT": "legalbert/model_config.json"
+  },
+  "test_evaluated": false,
+  "package_versions": {
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "23.0.1",
+    "matplotlib": "3.10.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.0",
+    "huggingface-hub": "1.33.0",
+    "safetensors": "0.8.0"
+  }
+}

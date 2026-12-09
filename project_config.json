@@ -1,0 +1,64 @@
+{
+  "project": "ContractLens",
+  "dataset": {
+    "name": "coastalcph/lex_glue",
+    "subset": "ledgar",
+    "splits": [
+      "train",
+      "validation",
+      "test"
+    ]
+  },
+  "categories": [
+    "Amendments",
+    "Arbitration",
+    "Assignments",
+    "Compliance With Laws",
+    "Confidentiality",
+    "Fees",
+    "Governing Laws",
+    "Indemnifications",
+    "Indemnity",
+    "Insurances",
+    "Intellectual Property",
+    "Notices",
+    "Payments",
+    "Remedies",
+    "Terminations",
+    "Warranties"
+  ],
+  "seed": 42,
+  "models": {
+    "baseline": "TF-IDF + logistic regression",
+    "sequence": "PyTorch BiLSTM",
+    "bert": "bert-base-uncased",
+    "legalbert": "nlpaueb/legal-bert-base-uncased"
+  },
+  "primary_metric": "macro_f1",
+  "low_resource": {
+    "target_categories": [
+      "Arbitration",
+      "Fees",
+      "Intellectual Property",
+      "Warranties"
+    ],
+    "real_per_target": 20,
+    "real_per_other": 100,
+    "additional_per_target": 20,
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "arms": [
+      "real_only",
+      "real_replay",
+      "synthetic"
+    ]
+  },
+  "evaluation": {
+    "split_policy": "Use official splits; audit normalized exact-text duplicates and conflicts.",
+    "selection_policy": "Select hyperparameters using train and validation only.",
+    "test_policy": "Run the final evaluation after model choices are fixed; acknowledge prior benchmark exposure."
+  }
+}

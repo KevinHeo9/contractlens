@@ -1,0 +1,284 @@
+model,actual,predicted,count
+BERT,Indemnity,Indemnifications,19
+BERT,Amendments,Terminations,5
+BERT,Assignments,Intellectual Property,4
+BERT,Fees,Payments,4
+BERT,Governing Laws,Arbitration,3
+BERT,Payments,Insurances,3
+BERT,Warranties,Assignments,3
+BERT,Assignments,Fees,2
+BERT,Assignments,Terminations,2
+BERT,Governing Laws,Compliance With Laws,2
+BERT,Indemnifications,Indemnity,2
+BERT,Insurances,Indemnifications,2
+BERT,Notices,Intellectual Property,2
+BERT,Notices,Payments,2
+BERT,Notices,Terminations,2
+BERT,Payments,Fees,2
+BERT,Payments,Notices,2
+BERT,Remedies,Arbitration,2
+BERT,Remedies,Indemnifications,2
+BERT,Terminations,Amendments,2
+BERT,Amendments,Compliance With Laws,1
+BERT,Amendments,Confidentiality,1
+BERT,Amendments,Insurances,1
+BERT,Assignments,Confidentiality,1
+BERT,Assignments,Payments,1
+BERT,Assignments,Warranties,1
+BERT,Compliance With Laws,Indemnifications,1
+BERT,Compliance With Laws,Payments,1
+BERT,Confidentiality,Terminations,1
+BERT,Fees,Amendments,1
+BERT,Fees,Insurances,1
+BERT,Indemnifications,Fees,1
+BERT,Indemnifications,Insurances,1
+BERT,Insurances,Compliance With Laws,1
+BERT,Intellectual Property,Assignments,1
+BERT,Intellectual Property,Confidentiality,1
+BERT,Notices,Amendments,1
+BERT,Notices,Arbitration,1
+BERT,Notices,Compliance With Laws,1
+BERT,Notices,Insurances,1
+BERT,Payments,Indemnifications,1
+BERT,Payments,Terminations,1
+BERT,Remedies,Confidentiality,1
+BERT,Remedies,Governing Laws,1
+BERT,Terminations,Notices,1
+BERT,Terminations,Payments,1
+BERT,Terminations,Remedies,1
+BERT,Warranties,Compliance With Laws,1
+BERT,Warranties,Confidentiality,1
+BERT,Warranties,Payments,1
+Balanced LR,Indemnifications,Indemnity,8
+Balanced LR,Indemnity,Indemnifications,8
+Balanced LR,Governing Laws,Arbitration,6
+Balanced LR,Notices,Payments,6
+Balanced LR,Notices,Terminations,6
+Balanced LR,Assignments,Intellectual Property,4
+Balanced LR,Fees,Payments,4
+Balanced LR,Terminations,Amendments,3
+Balanced LR,Amendments,Compliance With Laws,2
+Balanced LR,Amendments,Payments,2
+Balanced LR,Amendments,Terminations,2
+Balanced LR,Compliance With Laws,Payments,2
+Balanced LR,Governing Laws,Remedies,2
+Balanced LR,Insurances,Fees,2
+Balanced LR,Insurances,Indemnifications,2
+Balanced LR,Notices,Confidentiality,2
+Balanced LR,Terminations,Payments,2
+Balanced LR,Terminations,Remedies,2
+Balanced LR,Amendments,Remedies,1
+Balanced LR,Assignments,Amendments,1
+Balanced LR,Assignments,Confidentiality,1
+Balanced LR,Assignments,Fees,1
+Balanced LR,Assignments,Notices,1
+Balanced LR,Assignments,Payments,1
+Balanced LR,Assignments,Terminations,1
+Balanced LR,Assignments,Warranties,1
+Balanced LR,Compliance With Laws,Indemnifications,1
+Balanced LR,Compliance With Laws,Remedies,1
+Balanced LR,Confidentiality,Arbitration,1
+Balanced LR,Confidentiality,Compliance With Laws,1
+Balanced LR,Confidentiality,Terminations,1
+Balanced LR,Fees,Confidentiality,1
+Balanced LR,Fees,Indemnifications,1
+Balanced LR,Governing Laws,Compliance With Laws,1
+Balanced LR,Governing Laws,Confidentiality,1
+Balanced LR,Governing Laws,Notices,1
+Balanced LR,Indemnifications,Amendments,1
+Balanced LR,Indemnifications,Assignments,1
+Balanced LR,Indemnifications,Insurances,1
+Balanced LR,Indemnifications,Remedies,1
+Balanced LR,Intellectual Property,Confidentiality,1
+Balanced LR,Notices,Compliance With Laws,1
+Balanced LR,Notices,Insurances,1
+Balanced LR,Notices,Intellectual Property,1
+Balanced LR,Payments,Compliance With Laws,1
+Balanced LR,Payments,Fees,1
+Balanced LR,Payments,Notices,1
+Balanced LR,Payments,Terminations,1
+Balanced LR,Remedies,Arbitration,1
+Balanced LR,Remedies,Governing Laws,1
+Balanced LR,Remedies,Indemnifications,1
+Balanced LR,Warranties,Compliance With Laws,1
+Balanced LR,Warranties,Confidentiality,1
+Balanced LR,Warranties,Payments,1
+Balanced LR,Warranties,Terminations,1
+BiLSTM,Indemnifications,Indemnity,13
+BiLSTM,Indemnity,Indemnifications,8
+BiLSTM,Notices,Terminations,7
+BiLSTM,Fees,Payments,6
+BiLSTM,Payments,Fees,5
+BiLSTM,Assignments,Intellectual Property,3
+BiLSTM,Assignments,Payments,3
+BiLSTM,Terminations,Amendments,3
+BiLSTM,Terminations,Remedies,3
+BiLSTM,Warranties,Confidentiality,3
+BiLSTM,Amendments,Payments,2
+BiLSTM,Amendments,Remedies,2
+BiLSTM,Compliance With Laws,Confidentiality,2
+BiLSTM,Compliance With Laws,Payments,2
+BiLSTM,Confidentiality,Terminations,2
+BiLSTM,Governing Laws,Remedies,2
+BiLSTM,Indemnifications,Insurances,2
+BiLSTM,Indemnifications,Remedies,2
+BiLSTM,Insurances,Fees,2
+BiLSTM,Intellectual Property,Confidentiality,2
+BiLSTM,Notices,Amendments,2
+BiLSTM,Notices,Indemnifications,2
+BiLSTM,Payments,Terminations,2
+BiLSTM,Remedies,Fees,2
+BiLSTM,Terminations,Confidentiality,2
+BiLSTM,Terminations,Payments,2
+BiLSTM,Amendments,Compliance With Laws,1
+BiLSTM,Amendments,Terminations,1
+BiLSTM,Assignments,Confidentiality,1
+BiLSTM,Assignments,Notices,1
+BiLSTM,Assignments,Remedies,1
+BiLSTM,Compliance With Laws,Governing Laws,1
+BiLSTM,Compliance With Laws,Insurances,1
+BiLSTM,Compliance With Laws,Terminations,1
+BiLSTM,Fees,Amendments,1
+BiLSTM,Fees,Arbitration,1
+BiLSTM,Fees,Assignments,1
+BiLSTM,Fees,Terminations,1
+BiLSTM,Governing Laws,Compliance With Laws,1
+BiLSTM,Indemnifications,Arbitration,1
+BiLSTM,Indemnifications,Assignments,1
+BiLSTM,Indemnifications,Payments,1
+BiLSTM,Indemnifications,Warranties,1
+BiLSTM,Indemnity,Remedies,1
+BiLSTM,Indemnity,Warranties,1
+BiLSTM,Intellectual Property,Assignments,1
+BiLSTM,Intellectual Property,Insurances,1
+BiLSTM,Notices,Compliance With Laws,1
+BiLSTM,Notices,Confidentiality,1
+BiLSTM,Notices,Indemnity,1
+BiLSTM,Notices,Payments,1
+BiLSTM,Payments,Arbitration,1
+BiLSTM,Payments,Insurances,1
+BiLSTM,Payments,Notices,1
+BiLSTM,Remedies,Arbitration,1
+BiLSTM,Remedies,Confidentiality,1
+BiLSTM,Remedies,Governing Laws,1
+BiLSTM,Remedies,Indemnity,1
+BiLSTM,Terminations,Arbitration,1
+BiLSTM,Terminations,Assignments,1
+BiLSTM,Terminations,Notices,1
+BiLSTM,Terminations,Warranties,1
+BiLSTM,Warranties,Amendments,1
+BiLSTM,Warranties,Assignments,1
+BiLSTM,Warranties,Remedies,1
+BiLSTM,Warranties,Terminations,1
+LegalBERT,Indemnifications,Indemnity,15
+LegalBERT,Indemnity,Indemnifications,8
+LegalBERT,Assignments,Intellectual Property,5
+LegalBERT,Terminations,Amendments,5
+LegalBERT,Amendments,Warranties,3
+LegalBERT,Fees,Payments,3
+LegalBERT,Terminations,Payments,3
+LegalBERT,Amendments,Fees,2
+LegalBERT,Amendments,Terminations,2
+LegalBERT,Governing Laws,Arbitration,2
+LegalBERT,Governing Laws,Compliance With Laws,2
+LegalBERT,Notices,Intellectual Property,2
+LegalBERT,Payments,Fees,2
+LegalBERT,Payments,Notices,2
+LegalBERT,Remedies,Fees,2
+LegalBERT,Terminations,Remedies,2
+LegalBERT,Amendments,Compliance With Laws,1
+LegalBERT,Assignments,Confidentiality,1
+LegalBERT,Assignments,Fees,1
+LegalBERT,Assignments,Payments,1
+LegalBERT,Assignments,Warranties,1
+LegalBERT,Compliance With Laws,Indemnifications,1
+LegalBERT,Compliance With Laws,Payments,1
+LegalBERT,Confidentiality,Compliance With Laws,1
+LegalBERT,Fees,Confidentiality,1
+LegalBERT,Governing Laws,Confidentiality,1
+LegalBERT,Governing Laws,Indemnifications,1
+LegalBERT,Indemnifications,Fees,1
+LegalBERT,Indemnifications,Insurances,1
+LegalBERT,Indemnifications,Payments,1
+LegalBERT,Indemnifications,Remedies,1
+LegalBERT,Indemnifications,Warranties,1
+LegalBERT,Insurances,Fees,1
+LegalBERT,Notices,Amendments,1
+LegalBERT,Notices,Compliance With Laws,1
+LegalBERT,Notices,Insurances,1
+LegalBERT,Notices,Payments,1
+LegalBERT,Notices,Terminations,1
+LegalBERT,Notices,Warranties,1
+LegalBERT,Payments,Indemnity,1
+LegalBERT,Payments,Insurances,1
+LegalBERT,Remedies,Amendments,1
+LegalBERT,Remedies,Governing Laws,1
+LegalBERT,Terminations,Notices,1
+LegalBERT,Warranties,Assignments,1
+LegalBERT,Warranties,Compliance With Laws,1
+LegalBERT,Warranties,Confidentiality,1
+Logistic Regression,Indemnity,Indemnifications,17
+Logistic Regression,Fees,Payments,5
+Logistic Regression,Notices,Terminations,4
+Logistic Regression,Payments,Notices,3
+Logistic Regression,Terminations,Amendments,3
+Logistic Regression,Amendments,Compliance With Laws,2
+Logistic Regression,Assignments,Intellectual Property,2
+Logistic Regression,Fees,Indemnifications,2
+Logistic Regression,Insurances,Fees,2
+Logistic Regression,Insurances,Indemnifications,2
+Logistic Regression,Intellectual Property,Confidentiality,2
+Logistic Regression,Notices,Confidentiality,2
+Logistic Regression,Notices,Payments,2
+Logistic Regression,Terminations,Payments,2
+Logistic Regression,Amendments,Payments,1
+Logistic Regression,Assignments,Amendments,1
+Logistic Regression,Assignments,Confidentiality,1
+Logistic Regression,Assignments,Fees,1
+Logistic Regression,Assignments,Notices,1
+Logistic Regression,Assignments,Payments,1
+Logistic Regression,Compliance With Laws,Indemnifications,1
+Logistic Regression,Compliance With Laws,Notices,1
+Logistic Regression,Compliance With Laws,Payments,1
+Logistic Regression,Confidentiality,Compliance With Laws,1
+Logistic Regression,Confidentiality,Terminations,1
+Logistic Regression,Fees,Assignments,1
+Logistic Regression,Fees,Confidentiality,1
+Logistic Regression,Governing Laws,Compliance With Laws,1
+Logistic Regression,Indemnifications,Amendments,1
+Logistic Regression,Indemnifications,Assignments,1
+Logistic Regression,Indemnifications,Indemnity,1
+Logistic Regression,Indemnifications,Insurances,1
+Logistic Regression,Indemnity,Payments,1
+Logistic Regression,Intellectual Property,Assignments,1
+Logistic Regression,Intellectual Property,Compliance With Laws,1
+Logistic Regression,Payments,Compliance With Laws,1
+Logistic Regression,Payments,Terminations,1
+Logistic Regression,Remedies,Amendments,1
+Logistic Regression,Remedies,Arbitration,1
+Logistic Regression,Remedies,Governing Laws,1
+Logistic Regression,Remedies,Indemnifications,1
+Logistic Regression,Terminations,Remedies,1
+Logistic Regression,Warranties,Assignments,1
+Logistic Regression,Warranties,Compliance With Laws,1
+Logistic Regression,Warranties,Confidentiality,1
+Logistic Regression,Warranties,Insurances,1
+Logistic Regression,Warranties,Notices,1
+Logistic Regression,Warranties,Payments,1
+Logistic Regression,Warranties,Remedies,1
+Logistic Regression,Warranties,Terminations,1
+Majority Class,Notices,Governing Laws,408
+Majority Class,Amendments,Governing Laws,219
+Majority Class,Compliance With Laws,Governing Laws,205
+Majority Class,Assignments,Governing Laws,191
+Majority Class,Confidentiality,Governing Laws,161
+Majority Class,Indemnifications,Governing Laws,147
+Majority Class,Insurances,Governing Laws,126
+Majority Class,Payments,Governing Laws,117
+Majority Class,Terminations,Governing Laws,113
+Majority Class,Remedies,Governing Laws,109
+Majority Class,Warranties,Governing Laws,94
+Majority Class,Fees,Governing Laws,86
+Majority Class,Intellectual Property,Governing Laws,61
+Majority Class,Arbitration,Governing Laws,47
+Majority Class,Indemnity,Governing Laws,26
